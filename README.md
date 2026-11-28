@@ -1,4 +1,3 @@
-<img width="2002" height="566" alt="slime core" src="https://github.com/user-attachments/assets/81df23bc-f601-4f54-b18e-6b574328be69" />
 # SLIME-Core
 
 **Systemic Law Invariant Machine Environnement**

@@ -1,59 +1,59 @@
 # SLIME-Core
 
-**Systemic Law Invariant Machine Environnement**
+**Deterministic Actuation-Point Membrane (CoreXalt Public Engine Layer)**
 
-**SLIME-Core** is the **canonical execution membrane** of the SYF ecosystem,
-built from the Anathema-Breaker sealed resolution core.
+**SLIME-Core** is the public execution-membrane specification and reference
+foundation of the CoreXalt / SYF ecosystem, derived from the
+**Anathema-Breaker** deterministic resolution core.
 
-It is the public executable foundation that carries AB to the point of effect.
-Downstream membranes and product assemblies (SLIME-Enterprise, SAFA, SLIME-APP,
-and others) are derived from SLIME-Core — not from upstream law directly.
+It carries deterministic boundary enforcement to the point of effect.
+Downstream product assemblies (such as SLIME-Enterprise, SAFA, and managed
+editions) build on SLIME-Core rather than bypassing intermediate primitives.
 
-This repository exists to make the execution membrane:
+This repository exists to make the actuation membrane:
 - explicit
 - inspectable
 - verifiable
 
-**AB is the heart. SLIME-Core is the membrane.**
+**Anathema-Breaker is the core. SLIME-Core is the membrane.**
+
+Live cryptographic verification surface: [corexalt.com/wmw](https://www.corexalt.com/wmw)
 
 ---
 
 ## Public Engine Layer
 
-SLIME-Core completes the **public canonical engine layer** of the CoreXalt
-ecosystem:
+SLIME-Core completes the **CoreXalt** public engine lineage:
 
 ```text
 SYF-Core -> SYF-Gate -> SYF-Shield -> Anathema-Breaker -> SLIME-Core
 ```
 
-This layer remains open so the law, lineage, and audit surface are inspectable.
-Applied systems built from these engines, including SAFA, SLIME-Enterprise, and
-SLIME-APP, are controlled product editions. Enterprise or government deployments
-are expected to be sealed, signed, SBOM-backed, and distributed separately from
-the public engine layer.
+This layer remains public so the design invariants, lineage, and audit surface
+are inspectable. Applied product editions are packaged, signed, and distributed
+separately from the public engine layer.
 
 ---
 
-## Canonical Lineage
+## Architectural Lineage
 
-Canonical chronology of the ecosystem:
+Ecosystem chronology:
 
-1. **SYF-Core** — upstream thermodynamic theory (`R = (F × E) / K`)
+1. **SYF-Core** — foundational design invariants (thermodynamics-inspired)
 2. **SYF-Gate** — structural admissibility primitive
 3. **SYF-Shield** — capacity, progression, and irreversibility primitive
-4. **Anathema-Breaker** — sealed synthesis of Gate + Shield into a resolution core
-5. **SLIME-Core** — canonical execution membrane built from that core (this repo)
+4. **Anathema-Breaker** — deterministic Rust `no_std` synthesis of Gate + Shield
+5. **SLIME-Core** — actuation-point membrane derived from Anathema-Breaker (this repo)
 
-SLIME-Core is **not** the origin of the law. It is a **downstream derivation of
-Anathema-Breaker** that makes the sealed resolution core executable at the point
-of actuation.
+SLIME-Core is a **downstream derivation of Anathema-Breaker** that bridges the
+deterministic core to effect boundaries.
 
-- **Anathema-Breaker** provides the sealed resolution core.
-- **SLIME-Core** provides the executable binary membrane that carries that core
-  to the point of effect.
+- **Anathema-Breaker** provides the deterministic typestate resolution core.
+- **SLIME-Core** defines the actuation-point membrane and reference runner
+  that expose that core at the effect boundary.
 
-See `ARCHITECTURE_SECURITY_MODEL.md` for the full per-layer security model.
+See `ARCHITECTURE_SECURITY_MODEL.md` and `KNOWN_LIMITATIONS.md` for the full
+per-layer security model and explicit boundaries.
 
 ---
 
@@ -61,69 +61,55 @@ See `ARCHITECTURE_SECURITY_MODEL.md` for the full per-layer security model.
 
 To avoid ambiguity across the ecosystem:
 
-- **SLIME-Core** — the canonical public name of this repository and foundation,
-  used whenever distinguishing it from downstream derivatives (SLIME-Enterprise,
-  SAFA, SLIME-APP).
-- **SLIME v0** — a specific sealed canonical version of SLIME-Core.
-- **SLIME** — tolerated shorthand. Prefer **SLIME-Core** in canonical and
-  cross-repo references.
+- **SLIME-Core** — the public specification and reference foundation in this repository.
+- **SLIME v0** — a specific tagged baseline of SLIME-Core.
+- **SLIME** — shorthand used in product/integration contexts; prefer **SLIME-Core** in technical and cross-repo references.
 
 ---
 
-## Canonical Reading Notice
+## Reading Notice
 
 SLIME-Core is frequently misinterpreted.
 
 It is **not**:
 
-- a firewall  
-- a security tool  
-- a policy engine  
-- an AI alignment system  
-- a monitoring or observability layer  
-- a runtime system  
+- a network firewall
+- a general-purpose runtime or orchestrator
+- a mutable policy engine
+- an AI behavioral alignment system
+- a monitoring or observability layer
 
-SLIME-Core does **not control behavior**.
+SLIME-Core does **not** rely on steering probabilistic behavior.
 
-> It defines systems where certain behaviors cannot be expressed at all.
+> It defines structural boundaries at the actuation layer so out-of-policy effects are unrepresentable within the enforced interface.
 
 ---
 
-## What SLIME-Core Is
+## What SLIME-Core Defines
 
-SLIME-Core is a **canonical kernel** that encodes:
+SLIME-Core encodes:
 
-- structural constraints  
-- invariant-preserving transformations  
-- representability boundaries  
-- impossibility conditions  
-
-It operates at the level of:
-
-> **what can exist in a system — not what a system chooses to do**
+- structural effect constraints
+- invariant-preserving state transitions
+- explicit representability boundaries
+- fail-closed rejection conditions (`IMPOSSIBLE`)
 
 ---
 
 ## Repository Structure
 
+```text
+SLIME-Core/
+├── specs/       # Reference specifications (source of truth, documentation-only)
+├── noncanon/    # Reference executable runner (standalone, exploratory, non-authoritative)
+├── notes/       # Supporting design notes
+└── *.md         # Architecture, security model, conformance, and known limitations
+```
 
-specs/
-Canonical law-layer specifications
-(source of truth, documentation-only)
-
-noncanon/
-Reference executable runner
-(standalone, exploratory, non-authoritative)
-
-root/
-Documentation and canonical entry points
-
-
-### Notes
-
-- `specs/` is the canonical source of truth  
-- `noncanon/` exists for experimentation and testing  
-- the repository does not define a runtime system  
+Notes:
+- `specs/` is the normative reference specification.
+- `noncanon/` exists for local experimentation and testing.
+- This repository does not ship a full hosted runtime service.
 
 ---
 
@@ -131,76 +117,39 @@ Documentation and canonical entry points
 
 SLIME-Core does **not**:
 
-- execute actions  
-- evaluate policy  
-- expose APIs  
-- integrate with external systems  
-- define workflows  
-- encode product semantics  
-
-It is not:
-- an application layer  
-- a runtime environment  
-- a product component  
+- execute arbitrary user workflows
+- evaluate dynamic administrative policies
+- expose production SaaS APIs
+- bundle provider-specific integrations
 
 ---
 
 ## Relationship to SAFA
 
-SLIME-Core and SAFA are **complementary foundations**.
+SLIME-Core and [SAFA](https://github.com/AnathemaOfficial/SAFA) are
+complementary layers:
 
-- **SLIME-Core** defines what is structurally representable  
-- **SAFA** evaluates what is allowed  
+- **SLIME-Core** defines what effects are structurally representable at the boundary.
+- **SAFA** evaluates application-level policy predicates for agent integrations.
 
-In simplified terms:
-
-- SLIME-Core → **what can exist**  
-- SAFA → **what is allowed**  
-
-Both are:
-- composable  
-- product-agnostic  
-- independently usable  
-
-See: https://github.com/AnathemaOfficial/SAFA
+Both are composable, model-agnostic, and usable independently.
 
 ---
 
 ## Reference Runner (`noncanon/`)
 
-The `noncanon/` directory provides a minimal executable model:
-
-- enables experimentation with the kernel  
-- demonstrates evaluation mechanics  
-- supports exploration and testing  
-
-It is:
-- illustrative  
-- incomplete  
-- non-authoritative  
-
-The canonical model remains in `specs/`.
+The `noncanon/` directory provides a minimal executable model to demonstrate
+evaluation mechanics and support testing. It is illustrative and
+non-authoritative; the reference specification remains in `specs/`.
 
 ---
 
-## Doctrinal Integrity
+## Design Principles
 
-SLIME-Core follows strict principles:
-
-- **Structural, not behavioral**  
-  It defines constraints, not decisions  
-
-- **Impossibility over prevention**  
-  Effects are removed at the level of representation  
-
-- **Canonical over runtime**  
-  Specification is primary; execution is secondary  
-
-- **Product isolation**  
-  No product or provider semantics exist here  
-
-> If a system enforces behavior, it is not SLIME.  
-> If a system makes behavior impossible to express, it may be.
+- **Structural over behavioral** — enforce explicit interface boundaries instead of trusting model intent.
+- **Fail-closed by default** — ambiguity or missing proof resolves to rejection.
+- **Specification first** — contracts and invariants are documented explicitly alongside `KNOWN_LIMITATIONS.md`.
+- **Product isolation** — no vendor or LLM-provider lock-in inside the core specification.
 
 ---
 
@@ -208,33 +157,25 @@ SLIME-Core follows strict principles:
 
 SLIME-Core is useful for:
 
-- designing systems with strict invariants  
-- reasoning about effect boundaries  
-- exploring structural constraint models  
-- building higher-level systems on top of canonical guarantees  
+- designing deterministic effect boundaries around autonomous agents
+- reasoning about actuation-point invariants and fail-closed interfaces
+- inspecting how CoreXalt separates probabilistic reasoning from deterministic execution
 
-Suggested approach:
+Suggested reading order:
 
-1. Read `specs/` carefully  
-2. Use `noncanon/` for experimentation  
-3. Treat execution as illustrative, not authoritative  
+1. Read `ARCHITECTURE_SECURITY_MODEL.md` and `KNOWN_LIMITATIONS.md`
+2. Inspect `specs/`
+3. Explore `noncanon/` for executable reference experiments
 
 ---
 
 ## Status
 
-Active development.
+Active development. Specification and reference tooling evolve alongside
+formalization and verification work.
 
-SLIME-Core is a foundational model and may evolve as its formalization improves.
-
----
-
-## Philosophy
-
-> Do not restrict behavior.  
-> Remove the ability to express it.
 ---
 
 ## License
 
-Apache License 2.0 — see [LICENSE](LICENSE).
+Apache License 2.0 — see [LICENSE](./LICENSE).

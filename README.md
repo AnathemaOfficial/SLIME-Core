@@ -17,7 +17,9 @@ This repository exists to make the actuation membrane:
 
 **Anathema-Breaker is the core. SLIME-Core is the membrane.**
 
-Live cryptographic verification surface: [corexalt.com/wmw](https://www.corexalt.com/wmw)
+Try the [SLIME Live demo](https://www.corexalt.com/slime-live) to see an action verdict and its audit receipt.
+
+Explore the [WAX research lab](https://www.corexalt.com/wmw) for signed agent memory and recall.
 
 ---
 
